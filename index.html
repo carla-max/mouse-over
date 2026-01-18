@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumes Élite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <ul class="thum">
+            <li onmouseover="imgURL('./img/perfume1.png')"><img src="img/perfume1.png" alt="Perfume Ébano"/></li>
+            <li onmouseover="imgURL('./img/perfume2.png')"><img src="img/perfume2.png" alt="Perfume Ópalo"/></li>
+            <li onmouseover="imgURL('./img/perfume3.png')"><img src="img/perfume3.png" alt="Perfume Ámbar"/></li>
+        </ul>
+        <div class="imgBox">
+            <h2>Perfume Ébano Noir</h2>
+            <p class="description">Fragancia intensa con notas de sándalo, pachulí y vainilla</p>
+            <img src="img/perfume1.png" id="main-image" alt="Perfume Ébano Noir">
+            <ul class="size">
+                <span>Tamaño</span>
+                <li>30ml</li>
+                <li>50ml</li>
+                <li>100ml</li>
+                <li>200ml</li>
+            </ul>
+            <div class="price">$89.99</div>
+            <a href="#" class="btn">Agregar al Carrito</a>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
